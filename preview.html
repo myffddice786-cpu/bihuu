@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Bihuu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:
+linear-gradient(135deg,#0f172a,#111827,#1e293b);
+}
+
+.container{
+width:90%;
+max-width:700px;
+padding:45px;
+text-align:center;
+border-radius:30px;
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.15);
+box-shadow:0 20px 60px rgba(0,0,0,.45);
+color:white;
+animation:fade 1.5s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(40px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:70px;
+margin-bottom:20px;
+color:#ffd6e7;
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+opacity:.9;
+}
+
+.name{
+color:#ff7aa2;
+font-weight:600;
+}
+
+button{
+margin-top:40px;
+padding:15px 40px;
+font-size:18px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+transition:.3s;
+}
+
+#yes{
+background:#ff4d88;
+color:white;
+box-shadow:0 10px 30px rgba(255,77,136,.4);
+}
+
+#yes:hover{
+transform:scale(1.08);
+}
+
+#no{
+background:white;
+color:black;
+position:relative;
+margin-left:15px;
+}
+
+.message{
+display:none;
+margin-top:35px;
+font-size:30px;
+font-family:'Great Vibes',cursive;
+color:#ffd6e7;
+animation:fade 1s;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Bihuu</h1>
+
+<p>
+
+Sometimes, the most beautiful feelings are the hardest to explain.
+
+<br><br>
+
+Every moment, every smile, and every conversation with you has become something I genuinely treasure.
+
+<br><br>
+
+So today, I just want to ask one simple question...
+
+<br><br>
+
+<span class="name">Bihuu...</span>
+
+Will you make my world a little more beautiful?
+
+<br><br>
+
+— <span class="name">Sayam</span>
+
+</p>
+
+<button id="yes">Yes ❤️</button>
+<button id="no">No</button>
+
+<div class="message">
+✨ You just made me the happiest person alive. ❤️
+</div>
+
+</div>
+
+<script>
+
+const no=document.getElementById("no");
+
+no.addEventListener("mouseover",()=>{
+
+const x=Math.random()*(window.innerWidth-150);
+const y=Math.random()*(window.innerHeight-80);
+
+no.style.position="absolute";
+no.style.left=x+"px";
+no.style.top=y+"px";
+
+});
+
+document.getElementById("yes").onclick=()=>{
+
+document.querySelector(".message").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
